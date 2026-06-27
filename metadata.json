@@ -1,0 +1,6 @@
+{
+  "name": "CUBE",
+  "description": "The official CUBE© Software product and app downloads portal styled in classic 1998 retro blue-and-white UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
